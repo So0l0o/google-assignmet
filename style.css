@@ -1,0 +1,133 @@
+
+
+#container {
+    background-color: whitesmoke;
+}
+
+#header {
+    text-align: center;
+    height: 50px;
+    padding-bottom: 3%;
+}
+
+#nav_bar {
+    text-align: center;
+    background-color: rgb(204, 204, 204);
+    height: 100px;
+    width: 100%;
+    display: block;
+
+}
+
+.search{
+    background-color: rgb(199, 199, 199);
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+
+.input1{
+    width: 20%;
+    align-self: center;
+    border: 0px;
+    padding: 0px;
+    margin-bottom: 5px;
+    
+}
+
+.button{
+    background-color: rgb(199, 199, 199);
+}
+
+.button1{
+
+    display: inline-block;
+    width: 5%;
+}
+
+.button2{
+    display: inline-block;
+    width: 5%;
+
+
+}
+
+#main_content {
+    background-color: rgb(255, 255, 255);
+    height: 250px;
+    width: 100%;
+    display: inline-block;
+    vertical-align: top;
+    margin-top: 2px;
+
+
+}
+
+.subcontent {
+    background-color: rgb(130, 234, 248);
+    display: inline-block;
+    width: 30%;
+    height: 150px;
+    vertical-align: top;
+    text-align: center;
+    
+
+
+}
+
+.box1{
+     background-color: rgb(130, 234, 248);
+     display: block;
+     text-align: center;
+     margin-top: 10px;
+
+
+}
+
+.special{
+    background-color: rgb(130, 234, 248);
+    text-align: center;
+
+}
+
+.para2{
+    align-content: center;
+    background-color: rgb(130, 234, 248);
+
+}
+
+
+.subcontent3 {
+    background-color: rgb(130, 234, 248);
+    display: inline-block;
+    width: 39.6%;
+    height: 150px;
+    vertical-align: top;
+    text-align: center;
+}
+
+.Why{
+    background-color: rgb(130, 234, 248);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    gap: 20px;
+}
+
+#advertisements{
+    background-color: whitesmoke;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.para3{
+    background-color: whitesmoke;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    justify-content: center;
+    display: flex;
+
+}
